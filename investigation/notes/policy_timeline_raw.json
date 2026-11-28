@@ -45,12 +45,14 @@
     "source_url": "https://www.cirs-group.com/en/chemicals/china-temporarily-suspends-export-controls-on-key-raw-materials-including-rare-earths-lithium-batteries-and-diamond",
     "source_name": "CIRS Group; Global Times; Pillsbury; chemradar",
     "verified": true,
-    "note": "Legal end date of the suspension is 10 Nov 2026. On 28 Sep 2026 MOFCOM said the wider US–China truce runs to 10 Jan 2027, but as of 5 Nov 2026 no new announcement has moved the legal end date. Re-check after 10 Nov 2026.",
+    "note": "Outcome, checked 28 Nov 2026: extended. MOFCOM/GACC Announcement No. 58 of 2026 (9 Nov 2026) continues the suspension from 11 Nov 2026 to 10 Jan 2027, with no gap. The original legal end date was 10 Nov 2026. Re-check before 10 Jan 2027.",
     "source_call_ids": [
       "t008",
       "t010",
       "v045",
-      "v046"
+      "v046",
+      "p2611-03",
+      "p2611-04"
     ]
   },
   {
@@ -60,10 +62,12 @@
     "source_url": "http://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_5c68985a6b1a46778e2e8dbff1bb1601.html",
     "source_name": "MOFCOM Announcement No. 72 of 2025 (primary); CIRS Group",
     "verified": true,
-    "note": "Paragraph 1, the ban on dual-use exports to US military users, stays in force. As of 5 Nov 2026 no extension notice had been found. Re-check after 27 Nov 2026.",
+    "note": "Paragraph 1, the ban on dual-use exports to US military users, stays in force. Outcome, checked 28 Nov 2026: extended. MOFCOM Announcement No. 59 of 2026 (dated 23 Nov, published 24 Nov 2026) suspends paragraph 2 from 28 Nov 2026 to 27 Jan 2027. Re-check before 27 Jan 2027.",
     "source_call_ids": [
       "n2611a15",
-      "n2611a16"
+      "n2611a16",
+      "p2611-01",
+      "p2611-02"
     ]
   },
   {
@@ -155,10 +159,13 @@
     "source_name": "Novonix Form 6-K, 30 Oct 2026 (mirror of SEC filing)",
     "verified": false,
     "single_source": true,
-    "note": "Single source. Novonix gives oral argument as the second half of January 2027 and calls a voluntary remand unusual.",
+    "note": "Single source. Novonix gives oral argument as the second half of January 2027 and calls a voluntary remand unusual. Checked 28 Nov 2026: a Justia listing shows a Court of International Trade case, American Active Anode Material Producers v. United States, but the docket entries could not be read, and a Meticulous Research summary repeats the Novonix account. No report of a remand being granted was found.",
     "source_call_ids": [
       "n2611a20",
-      "n2611a21"
+      "n2611a21",
+      "p2611-07",
+      "p2611-08",
+      "p2611-09"
     ]
   },
   {
@@ -175,16 +182,57 @@
     ]
   },
   {
+    "date": "2026-11-09",
+    "measure": "China extends the suspension of the October 2025 graphite and lithium-battery export controls to 10 Jan 2027 (MOFCOM/GACC Announcement No. 58 of 2026)",
+    "relevance": "Keeps the anode, battery and anode-equipment controls paused. The 2023 graphite licensing (No. 39) is unaffected.",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+    "source_name": "MOFCOM (primary, 9 Nov 2026); GraphiteHub; Benchmark Minerals; Global Trade Alert",
+    "verified": true,
+    "note": "Continues the suspension of Announcements No. 55, 56, 57 and 58 of 2025 (and MOFCOM No. 61 and 62) from 11 Nov 2026 to 10 Jan 2027. Checked 28 Nov 2026.",
+    "source_call_ids": [
+      "p2611-03",
+      "p2611-04"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "measure": "BIS final rule extends the suspension of the Affiliates Rule to 10 Jan 2027 (Federal Register document 2026-22793)",
+    "relevance": "The 50% ownership extension of US export restrictions did not return on 10 Nov 2026. It is suspended, not withdrawn.",
+    "source_url": "https://www.federalregister.gov/d/2026-22793",
+    "source_name": "Federal Register (page text not retrievable); Baker McKenzie; Kelley Drye; ABA Banking Journal; Kharon",
+    "verified": true,
+    "note": "Law-firm notes say BIS released the rule on 5 Nov 2026 and that it was due to publish on 9 Nov. The Federal Register page returned no text, so the rule text was not read; several independent secondary sources agree on the number and date. Checked 28 Nov 2026.",
+    "source_call_ids": [
+      "p2611-05",
+      "p2611-06"
+    ]
+  },
+  {
     "date": "2026-11-10",
     "measure": "BIS Affiliates Rule due to return unless BIS extends its suspension",
-    "relevance": "Scheduled, not yet an event. The rule would extend US export restrictions to foreign firms owned 50% or more by listed parties. It was the US side of the same deal as Announcement No. 70, whose suspension legally ends the same day.",
+    "relevance": "The rule would extend US export restrictions to foreign firms owned 50% or more by listed parties. It was the US side of the same deal as Announcement No. 70, whose suspension was due to end the same day.",
     "source_url": "https://www.dechert.com/knowledge/onpoint/2026/10/bis-affiliates-rule--november-10-reimposition-remains-scheduled-.html",
     "source_name": "Dechert (28 Oct 2026), citing the BIS final rule of 12 Nov 2025",
     "verified": true,
-    "note": "As of 28 Oct 2026 BIS had published no extension. An extension to 10 Jan 2027 is expected but unconfirmed. Re-check after 10 Nov 2026.",
+    "note": "Outcome, checked 28 Nov 2026: extended. A BIS final rule (Federal Register document 2026-22793) moves the end of the suspension to 10 Jan 2027, so the rule did not return on 10 Nov 2026. Law-firm notes say BIS released it on 5 Nov and it was due to publish on 9 Nov. The Federal Register page returned no text, so the outcome rests on secondary reports. Re-check before 10 Jan 2027.",
     "source_call_ids": [
       "n2611a17",
-      "n2611a18"
+      "n2611a18",
+      "p2611-05",
+      "p2611-06"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "measure": "China extends the suspension of paragraph 2 of Announcement No. 46 of 2024 to 27 Jan 2027 (MOFCOM Announcement No. 59 of 2026)",
+    "relevance": "Keeps the stricter end-user and end-use review of dual-use graphite going to the US paused for two more months. Paragraph 1, on US military users, is unchanged.",
+    "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html",
+    "source_name": "MOFCOM (primary, dated 23 Nov 2026, posted 24 Nov); ChemRadar; GraphiteHub; Global Times",
+    "verified": true,
+    "note": "Suspension runs 28 Nov 2026 to 27 Jan 2027. The MOFCOM page gives the dates; the announcement number comes from the secondary sources. Checked 28 Nov 2026.",
+    "source_call_ids": [
+      "p2611-01",
+      "p2611-02"
     ]
   }
 ]
