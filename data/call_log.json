@@ -15840,6 +15840,652 @@
       "entity_ids": [],
       "step": "verify",
       "case_id": "general"
+    },
+    {
+      "id": "m2612-01",
+      "timestamp": "2026-12-01T15:06:40Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity 2omCekb1… (BTR Indonesia, case 1 main ID)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Error again; ID still does not open",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "failed",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-02",
+      "timestamp": "2026-12-01T15:06:41Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity El_6QFk0… (BTR Mediterranean New Material Technology)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; Tangier, registered Oct 2023, 0 trade rows on this record",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-03",
+      "timestamp": "2026-12-01T15:06:42Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity Fj3vtxDr… (POSCO Future M)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; 10,700 sent and 1,799 received trade rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-04",
+      "timestamp": "2026-12-01T15:06:43Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity WG1hrSwG… (Zichen Malaysia)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; registered 23 Sep 2025, 0 trade",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-05",
+      "timestamp": "2026-12-01T15:06:44Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity _WCNtC_i… (EVE Energy Malaysia)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; 142 sent and 3,599 received rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-06",
+      "timestamp": "2026-12-01T15:06:45Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity TeFCWTgd… (Gotion Illinois, case 7 plant ID)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Error again; ID still does not open",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "failed",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-07",
+      "timestamp": "2026-12-01T15:06:46Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity NvC-a4Bg… (Syrah Technologies LLC)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Error again; ID still does not open",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "failed",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-08",
+      "timestamp": "2026-12-01T15:06:47Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity ySemfyJJ… (Linergy Power)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; 94 sent and 2,775 received rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-09",
+      "timestamp": "2026-12-01T15:06:48Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity VyUeBf-i… (CATL Hungary registry record)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; active status dated 22 Jul 2026, 0 trade on this record",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-10",
+      "timestamp": "2026-12-01T15:06:49Z",
+      "server": "sayari",
+      "tool": "get_entity_summary",
+      "params": {
+        "summary": "entity d36wLU72… (PT Huayue Nickel Cobalt)"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Opens; 409 sent and 25,613 received rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-11",
+      "timestamp": "2026-12-01T15:06:50Z",
+      "server": "sayari",
+      "tool": "search_entities",
+      "params": {
+        "summary": "\"Zhongke Xingcheng Sohar\", limit 5"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "0 records",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-12",
+      "timestamp": "2026-12-01T15:06:51Z",
+      "server": "sayari",
+      "tool": "search_entities",
+      "params": {
+        "summary": "\"INDONESIA BTR NEW ENERGY MATERIAL\", limit 5"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "2 records: ekoH1fr8… (mapped) and a sparse Jakarta Barat record sr5iobhj…",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-13",
+      "timestamp": "2026-12-01T15:06:52Z",
+      "server": "sayari",
+      "tool": "search_entities",
+      "params": {
+        "summary": "\"GOTION ILLINOIS NEW ENERGY\", limit 5"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "3 records: nPWKaWyZ… (company), a person-typed duplicate, an EPA facility record",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-14",
+      "timestamp": "2026-12-01T15:06:53Z",
+      "server": "sayari",
+      "tool": "search_entities",
+      "params": {
+        "summary": "\"SYRAH TECHNOLOGIES\", limit 5"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "5 records incl. I7QWK7f0… (mapped) and EPA facility records",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-15",
+      "timestamp": "2026-12-01T15:06:54Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity ekoH1fr8…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "0 owners",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-16",
+      "timestamp": "2026-12-01T15:06:55Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity El_6QFk0…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "2 owners: BNUO International Holding (Singapore) and BTR New Material Group",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-17",
+      "timestamp": "2026-12-01T15:06:56Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity Fj3vtxDr…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Large result (50 holders, saved to file): POSCO Holdings records, NPS, POSTECH, employee share association",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-18",
+      "timestamp": "2026-12-01T15:06:57Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity WG1hrSwG…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Large result (50 holders): Putailai (Singapore) Pte. Ltd. then Shanghai Putailai shareholders",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-19",
+      "timestamp": "2026-12-01T15:06:58Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity _WCNtC_i…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Large result (50 holders): EVE Asia Co., Limited then EVE Energy shareholders",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-20",
+      "timestamp": "2026-12-01T15:06:59Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity ySemfyJJ…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Large result (50 holders): Ampace-linked chain then CATL shareholders and funds",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-21",
+      "timestamp": "2026-12-01T15:07:00Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity VyUeBf-i…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Large result (50 holders): via CATL Hong Kong, CATL shareholders and funds",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-22",
+      "timestamp": "2026-12-01T15:07:01Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity d36wLU72…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "2 individuals from Indonesia's register, both already on the site",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-23",
+      "timestamp": "2026-12-01T15:07:02Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity nPWKaWyZ…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "0 owners",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-24",
+      "timestamp": "2026-12-01T15:07:03Z",
+      "server": "sayari",
+      "tool": "find_beneficial_owners",
+      "params": {
+        "summary": "entity I7QWK7f0…, limit 10"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "1 owner: Syrah US Holdings Pty Ltd",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-25",
+      "timestamp": "2026-12-01T15:07:04Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"INDONESIA BTR NEW ENERGY MATERIAL\", arrival USA, compact, no departure filter"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "75 rows (was 68); newest 28 Oct 2026 to FNS Inc (HS 3801.10), then 16 Oct 2026 (FNS, 3801.10 and 3801.90), 19 Sep 2026 (LG Energy Solution Michigan)",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-26",
+      "timestamp": "2026-12-01T15:07:05Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"BTR MEDITERRANEAN\", no country filter, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "17 inbound rows (construction goods; 3 graphite rows 19 Aug 2026); no exports",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-27",
+      "timestamp": "2026-12-01T15:07:06Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"ZICHEN MALAYSIA\", compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "0 rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-28",
+      "timestamp": "2026-12-01T15:07:07Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"JIANGXI ZICHEN\", arrival USA, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "10 rows of graphite; latest Jul 2025",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-29",
+      "timestamp": "2026-12-01T15:07:08Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"POSCO FUTURE M\", arrival USA, HS 3801, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "223 rows; first page newest is Feb 2026 (Panasonic Procurement, HS 3801.10)",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-30",
+      "timestamp": "2026-12-01T15:07:09Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"EVE ENERGY MALAYSIA\", arrival USA, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "30 rows (was 29); newest 22 Oct 2026 (HS 8507.90, Briggs & Stratton)",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-31",
+      "timestamp": "2026-12-01T15:07:10Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"GOTION ILLINOIS NEW ENERGY\", no country filter, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "124 rows; Manteno record got 1 filter-parts row (21 Oct 2026); Gotion Inc. received cells and packs from Hefei Gotion and Tongcheng Guoxuan; no graphite",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-32",
+      "timestamp": "2026-12-01T15:07:11Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"SYRAH TECHNOLOGIES\", arrival USA, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "75 rows (was 74); new row is a conveyor (HS 8428) 26 Oct 2026; latest graphite 2024",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-33",
+      "timestamp": "2026-12-01T15:07:12Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"LINERGY POWER\", arrival USA, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "17 rows of cells; latest 13 Sep 2026 (Eaton)",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-34",
+      "timestamp": "2026-12-01T15:07:13Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"CONTEMPORARY AMPEREX TECHNOLOGY HUNGARY\", compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "1 row, a transformer, Sep 2025",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-35",
+      "timestamp": "2026-12-01T15:07:14Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"HUAYUE NICKEL COBALT\", arrival USA, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "55 rows; valves and valve parts only, latest Feb 2026; no nickel rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-36",
+      "timestamp": "2026-12-01T15:07:15Z",
+      "server": "sayari",
+      "tool": "search_shipments",
+      "params": {
+        "summary": "\"ZHONGKE\" graphite, arrival OMN, compact"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "0 rows",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-37",
+      "timestamp": "2026-12-01T15:07:16Z",
+      "server": "tavily",
+      "tool": "tavily_search",
+      "params": {
+        "summary": "BTR Tangier, Zhongke Sohar, Zichen Malaysia anode plant news, past month"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "AIIB proposes US$65.15 million loan to BTR's Tangier anode company (project summary 26 Oct 2026); nothing new on Oman or Malaysia",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
+    },
+    {
+      "id": "m2612-38",
+      "timestamp": "2026-12-01T15:07:17Z",
+      "server": "tavily",
+      "tool": "tavily_search",
+      "params": {
+        "summary": "Gotion, Huayou, EVE, CATL, BTR added to US government list, past month"
+      },
+      "question": "Re-check of a published claim",
+      "purpose": "Re-check (recheck-2026-12)",
+      "result_summary": "Only an older, undated report of lawmakers urging UFLPA listing of CATL and Gotion; no new list additions found",
+      "interpretation": "See investigation/notes/recheck-2026-12.md for the claim this call checked.",
+      "scorecard": "worked",
+      "entity_ids": [],
+      "step": "verify",
+      "case_id": "general"
     }
   ]
 }
