@@ -1971,8 +1971,8 @@
       "case": "case-2",
       "plant": "BTR Mediterranean (Tangier, Morocco)",
       "status": "First graphite shipped from Indonesia (Aug 2026); no exports yet",
-      "last_checked": "2026-11-05",
-      "next_check": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "next_check": "2027-01-01",
       "watch_for": [
         "First exports from Tangier, especially to US or Mexican battery plants",
         "More graphite from BTR Indonesia or China",
@@ -1984,8 +1984,8 @@
       "case": "case-3",
       "plant": "Zhongke Xingcheng Sohar (Oman)",
       "status": "Under construction",
-      "last_checked": "2026-11-05",
-      "next_check": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "next_check": "2027-01-01",
       "watch_for": [
         "A Sayari record for the Oman project company",
         "Chinese inputs arriving at Sohar",
@@ -1997,8 +1997,8 @@
       "case": "case-5",
       "plant": "Zichen Malaysia (Kedah, Malaysia)",
       "status": "Under construction",
-      "last_checked": "2026-11-05",
-      "next_check": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "next_check": "2027-01-01",
       "watch_for": [
         "First imports of needle coke or graphite precursors",
         "First exports and their buyers",
@@ -2239,113 +2239,113 @@
   ],
   "checks": {
     "case-1": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-01",
-        "m2611-13",
-        "m2611-24",
-        "m2611-26"
+        "m2612-01",
+        "m2612-12",
+        "m2612-15",
+        "m2612-25"
       ]
     },
     "case-2": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-02",
-        "m2611-09",
-        "m2611-15",
-        "m2611-20",
-        "m2611-27",
-        "m2611-39"
+        "m2612-02",
+        "m2612-16",
+        "m2612-26",
+        "m2612-37"
       ]
     },
     "case-3": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-03",
-        "m2611-37",
-        "m2611-38",
-        "m2611-39"
+        "m2612-11",
+        "m2612-36",
+        "m2612-37"
       ]
     },
     "case-4": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-04",
-        "m2611-16",
-        "m2611-30"
+        "m2612-03",
+        "m2612-17",
+        "m2612-29"
       ]
     },
     "case-5": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-05",
-        "m2611-17",
-        "m2611-28",
-        "m2611-29",
-        "m2611-39"
+        "m2612-04",
+        "m2612-18",
+        "m2612-27",
+        "m2612-28",
+        "m2612-37"
       ]
     },
     "case-6": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-06",
-        "m2611-18",
-        "m2611-31",
-        "m2611-40"
+        "m2612-05",
+        "m2612-19",
+        "m2612-30",
+        "m2612-38"
       ]
     },
     "case-7": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-07",
-        "m2611-19",
-        "m2611-32",
-        "m2611-40"
+        "m2612-06",
+        "m2612-13",
+        "m2612-23",
+        "m2612-31",
+        "m2612-38"
       ]
     },
     "case-8": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-08",
-        "m2611-14",
-        "m2611-25",
-        "m2611-33"
+        "m2612-07",
+        "m2612-14",
+        "m2612-24",
+        "m2612-32"
       ]
     },
     "case-9": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-09",
-        "m2611-20",
-        "m2611-26",
-        "m2611-27"
+        "m2612-01",
+        "m2612-02",
+        "m2612-12",
+        "m2612-15",
+        "m2612-16",
+        "m2612-25",
+        "m2612-26"
       ]
     },
     "case-10": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-10",
-        "m2611-21",
-        "m2611-34",
-        "m2611-40"
+        "m2612-08",
+        "m2612-20",
+        "m2612-33"
       ]
     },
     "case-11": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-11",
-        "m2611-22",
-        "m2611-35",
-        "m2611-40"
+        "m2612-09",
+        "m2612-21",
+        "m2612-34",
+        "m2612-38"
       ]
     },
     "case-12": {
-      "date": "2026-11-05",
+      "date": "2026-12-01",
       "call_ids": [
-        "m2611-12",
-        "m2611-23",
-        "m2611-36",
-        "m2611-40"
+        "m2612-10",
+        "m2612-22",
+        "m2612-35",
+        "m2612-38"
       ]
     }
   },

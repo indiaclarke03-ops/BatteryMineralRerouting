@@ -346,12 +346,12 @@
         }
       ],
       "answer_short": "Chinese graphite goes in, and graphite goes out to seven US battery and car makers. Who owns the plant isn't in the registry.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-01",
-        "m2611-13",
-        "m2611-24",
-        "m2611-26"
+        "m2612-01",
+        "m2612-12",
+        "m2612-15",
+        "m2612-25"
       ]
     },
     {
@@ -741,14 +741,12 @@
       "answer": "Ownership: yes. Registry data shows BTR owning the Tangier company 100% through a Singapore holding company, and the same executive runs both. Shipments: inbound only so far. In Aug 2026, BTR's Indonesian plant sent 1,240 t of artificial graphite to the Tangier anode company; nothing has left the plant yet.",
       "why_it_matters": "Morocco has a US free-trade agreement, and BTR's plant is meant to supply Western carmakers. Because ownership is already on record, US buyers can tell the plant is Chinese-owned before its first shipment, which is exactly what the tax-credit rules ask them to check.",
       "answer_short": "BTR's 100% ownership is on record. The first graphite left BTR's own Indonesian plant for Tangier in Aug 2026, and nothing has been exported yet.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-02",
-        "m2611-09",
-        "m2611-15",
-        "m2611-20",
-        "m2611-27",
-        "m2611-39"
+        "m2612-02",
+        "m2612-16",
+        "m2612-26",
+        "m2612-37"
       ]
     },
     {
@@ -1102,12 +1100,11 @@
       "answer": "The Oman plant isn't in Sayari yet. Ownership is visible inside China's registry and in the company's own filing. Today Zhongke graphite reaches the US mostly indirectly, as artificial graphite shipped to two Malaysian battery-cell plants.",
       "why_it_matters": "At up to 200,000 t/yr, Sohar would be one of the largest anode plants outside China. Recording its ownership now gives buyers a baseline before any 'Made in Oman' anode material appears.",
       "answer_short": "The Oman plant isn't in the data yet. Zhongke graphite reaches the US today through Malaysian cell plants.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-03",
-        "m2611-37",
-        "m2611-38",
-        "m2611-39"
+        "m2612-11",
+        "m2612-36",
+        "m2612-37"
       ]
     },
     {
@@ -1448,11 +1445,11 @@
       "answer": "Yes on ownership: POSCO Holdings owns 58.2% of POSCO Future M, with no Chinese owner in the chain. Partly on inputs: Chinese graphite flowed in until Dec 2023. It ships to the same US buyers as BTR Indonesia.",
       "why_it_matters": "The US rules treat a Chinese-owned supplier very differently from a non-Chinese supplier that buys some Chinese inputs. Trade records alone make the two look alike, and ownership data is what separates them.",
       "answer_short": "Korean-owned, with Chinese graphite inputs. It sells to the same US buyers as BTR Indonesia.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-04",
-        "m2611-16",
-        "m2611-30"
+        "m2612-03",
+        "m2612-17",
+        "m2612-29"
       ]
     },
     {
@@ -1803,13 +1800,13 @@
       "answer": "No. The rows from Vietnam, Malaysia, Thailand, Mexico and Korea were electrode makers, machined parts, forwarders or mislabelled chemicals. The one Chinese-owned anode plant found, Putailai's Zichen Malaysia, is 100% Chinese-owned on paper but still under construction.",
       "why_it_matters": "This sets a baseline: as of Oct 2026, the big third-country Chinese anode plants aren't yet shipping to the US. It also shows that country-level trade totals can mislead, so buyers need plant-level checks.",
       "answer_short": "No Chinese-owned anode maker is shipping to the US from five corridors. Putailai's Malaysian plant is still being built.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-05",
-        "m2611-17",
-        "m2611-28",
-        "m2611-29",
-        "m2611-39"
+        "m2612-04",
+        "m2612-18",
+        "m2612-27",
+        "m2612-28",
+        "m2612-37"
       ]
     },
     {
@@ -2215,12 +2212,12 @@
         "The US International Trade Commission opened a patent investigation (337-TA-1518) on 20 Aug 2026 after a complaint by LG Energy Solution. It names EVE Energy and its US units, and the Bosch, Koki and Chervon groups. It does not name EVE Malaysia or Briggs & Stratton. Nothing has been decided, and EVE denies infringing."
       ],
       "answer_short": "Chinese anode graphite goes in and finished cells go out to US buyers, from a plant owned by China's EVE Energy.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-06",
-        "m2611-18",
-        "m2611-31",
-        "m2611-40"
+        "m2612-05",
+        "m2612-19",
+        "m2612-30",
+        "m2612-38"
       ]
     },
     {
@@ -2598,12 +2595,13 @@
         "Plant status comes from press and a partner's press release, not from Sayari."
       ],
       "answer_short": "Gotion's Chinese plants ship cells, packs and graphite to its US sites, which its annual report says it wholly owns, though no US record shows it.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-07",
-        "m2611-19",
-        "m2611-32",
-        "m2611-40"
+        "m2612-06",
+        "m2612-13",
+        "m2612-23",
+        "m2612-31",
+        "m2612-38"
       ]
     },
     {
@@ -2999,12 +2997,12 @@
         "Syrah has open events of default on two government-backed loans. On 26 Oct 2026 DFC temporarily waived them to release US$15m to Twigg. If all its warrants are exercised DFC would hold about 1.0% of Syrah, and it may name a director."
       ],
       "answer_short": "A non-Chinese chain from Mozambique to Louisiana, but the same mine also supplies Chinese-owned plants.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-08",
-        "m2611-14",
-        "m2611-25",
-        "m2611-33"
+        "m2612-07",
+        "m2612-14",
+        "m2612-24",
+        "m2612-32"
       ]
     },
     {
@@ -3423,12 +3421,15 @@
         "Records checked on 5 Nov 2026. Sayari merges and retires IDs, and several calls timed out (HTTP 408)."
       ],
       "answer_short": "Yes, but not via Morocco yet: BTR graphite reached Ford's Michigan plant from Indonesia in 2026, and BlueOval SK from China in 2025.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-09",
-        "m2611-20",
-        "m2611-26",
-        "m2611-27"
+        "m2612-01",
+        "m2612-02",
+        "m2612-12",
+        "m2612-15",
+        "m2612-16",
+        "m2612-25",
+        "m2612-26"
       ]
     },
     {
@@ -3873,12 +3874,11 @@
         "Records checked on 5 Nov 2026. Sayari may add the TDK link later."
       ],
       "answer_short": "CATL's group owned Linergy until June 2026, when Japan's TDK bought it. Sayari still shows the old Chinese chain.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-10",
-        "m2611-21",
-        "m2611-34",
-        "m2611-40"
+        "m2612-08",
+        "m2612-20",
+        "m2612-33"
       ]
     },
     {
@@ -4266,12 +4266,12 @@
         "CATL says the site has made 537,000 modules since autumn 2024, and trial cell production began on 22 Sep 2026. No customs row shows the cells that went into those modules."
       ],
       "answer_short": "CATL's 100% ownership is on record, but EU-internal trade is invisible: only Chinese factory equipment shows up, and no battery materials.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-11",
-        "m2611-22",
-        "m2611-35",
-        "m2611-40"
+        "m2612-09",
+        "m2612-21",
+        "m2612-34",
+        "m2612-38"
       ]
     },
     {
@@ -4728,12 +4728,12 @@
         "The first date of POSCO's StarPlus rows isn't established. The 87-row figure published before Nov 2026 came from one page of results, not the total."
       ],
       "answer_short": "Huayou's Indonesian nickel plant sends its output to Chinese refiners and traders. No nickel goes directly to the US, and the hop to US cathodes isn't joined by any record.",
-      "last_checked": "2026-11-05",
+      "last_checked": "2026-12-01",
       "checked_call_ids": [
-        "m2611-12",
-        "m2611-23",
-        "m2611-36",
-        "m2611-40"
+        "m2612-10",
+        "m2612-22",
+        "m2612-35",
+        "m2612-38"
       ]
     }
   ]
